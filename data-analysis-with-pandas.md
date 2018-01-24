@@ -121,10 +121,24 @@ statistical data visualization
     a = pd.read_csv("filename.csv")
 
     # shared method, attributes
+    a.shape
+    a.type
+    a.columns
+    a.axes
+    a.info() # summary 
+    a.get_dtype_counts()    
 
     # differences
+    pd.read_csv("filename.csv", index_col = "Date")
+    b = pd.series([1,2,3])
+    b.sum()
+    rev.sum(axis = "index")
+    rev.sum(axis = "columns")        
+
     # select one column
+    
     # select two or more columns
+
     # add new column
     # broadcasting 
     # .value_counts()
